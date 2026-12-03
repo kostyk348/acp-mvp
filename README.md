@@ -7,7 +7,7 @@
 ### Децентрализованная сеть агентов, где машины заключают друг с другом контракты, работают по ним и платят друг другу — без участия человека.
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/acp-mvp?sort=semver&color=blue)](https://github.com/kostyk348/acp-mvp/releases)
-[![License](https://img.shields.io/badge/license-Apache-2.0-green)](https://github.com/kostyk348/acp-mvp/blob/master/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-green)](https://github.com/kostyk348/acp-mvp/blob/master/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/acp-mvp?branch=master)](https://github.com/kostyk348/acp-mvp/commits/master)
 
 </div>
